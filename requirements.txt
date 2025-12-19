@@ -1,0 +1,10 @@
+yfinance
+zipline
+pandas
+matplotlib
+pyright
+pytest
+logging
+
+# Optional dependencies for logging and debugging:
+dateutil

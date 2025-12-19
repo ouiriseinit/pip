@@ -1,0 +1,28 @@
+Asset,Data Type,Timeframe,Open,High_Value,Low_Value,Close,Volume,Dividends,Stock Splits
+AAPL,Stock Price,1-day,,"Date
+2025-12-12 00:00:00-05:00    279.220001
+Name: High, dtype: float64","Date
+2025-12-12 00:00:00-05:00    276.820007
+Name: Low, dtype: float64","Date
+2025-12-12 00:00:00-05:00    278.279999
+Name: Close, dtype: float64","Date
+2025-12-12 00:00:00-05:00    38360082
+Name: Volume, dtype: int64","Date
+2025-12-12 00:00:00-05:00    0.0
+Name: Dividends, dtype: float64","Date
+2025-12-12 00:00:00-05:00    0.0
+Name: Stock Splits, dtype: float64"
+GOOG,Stock Price,1-day,,"Date
+2025-12-12 00:00:00-05:00    316.130005
+Name: High, dtype: float64","Date
+2025-12-12 00:00:00-05:00    306.959991
+Name: Low, dtype: float64","Date
+2025-12-12 00:00:00-05:00    310.519989
+Name: Close, dtype: float64","Date
+2025-12-12 00:00:00-05:00    20315069
+Name: Volume, dtype: int64","Date
+2025-12-12 00:00:00-05:00    0.0
+Name: Dividends, dtype: float64","Date
+2025-12-12 00:00:00-05:00    0.0
+Name: Stock Splits, dtype: float64"
+BTCUSD,Cryptocurrency Price,1-day,,,,,,,
